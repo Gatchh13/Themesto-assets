@@ -1,0 +1,26 @@
+{
+  "name": "themesto",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Themesto: environmental controller for living enclosures (app, Raspberry Pi hub, ESP32 firmware)",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "mock": "node mock-esp32-server.js",
+    "hub": "npm run build && cd hub && npm install && npm start"
+  },
+  "eslintConfig": { "extends": ["react-app"] },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+build/
+hub/node_modules/
+# Gaspar's live data stays on the Pi
+hub/data/
+# Wi-Fi password and API key
+firmware/**/secrets.h
+firmware/test/test_logic
+.DS_Store
+*.log
